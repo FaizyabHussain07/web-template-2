@@ -1,0 +1,407 @@
+/* General styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.logo img {
+    height: 40px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+}
+
+nav a {
+    font-weight: bold;
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-info span {
+    font-size: 12px;
+    font-weight: bold;
+    color: #aaa;
+}
+
+.contact-info a {
+    font-weight: bold;
+}
+
+.contact-info i {
+    font-size: 20px;
+    color: #00a09a;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('images/future-of-care.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: left;
+    padding: 100px 50px;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero .subtitle {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin: 10px 0 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    background-color: #fff;
+    color: #333;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-stats {
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    display: flex;
+    gap: 50px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px 40px;
+    border-radius: 5px;
+}
+
+.stat {
+    text-align: center;
+    color: #333;
+}
+
+.stat h3 {
+    font-size: 36px;
+    margin: 0;
+    color: #00a09a;
+}
+
+.stat p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+/* Why Intermed Section */
+.why-intermed {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.why-intermed .subtitle {
+    color: #00a09a;
+    font-weight: bold;
+}
+
+.why-intermed h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background-color: #f9f9f9;
+    padding: 40px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: left;
+}
+
+.card i {
+    font-size: 40px;
+    color: #00a09a;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.card:first-child {
+    background-color: #00a09a;
+    color: white;
+}
+
+.card:first-child i,
+.card:first-child h3 {
+    color: white;
+}
+
+/* Future of Care Section */
+.future-of-care {
+    display: flex;
+    align-items: center;
+    padding: 80px 50px;
+    gap: 50px;
+}
+
+.future-of-care .text-content {
+    flex: 1;
+}
+
+.future-of-care .subtitle {
+    color: #00a09a;
+    font-weight: bold;
+}
+
+.future-of-care h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.future-of-care p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.future-of-care button {
+    background-color: #00a09a;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.future-of-care .image-content {
+    flex: 1;
+}
+
+.future-of-care img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Testimonial Section */
+.testimonial {
+    background-color: #005f5a;
+    color: white;
+    text-align: center;
+    padding: 80px 50px;
+}
+
+.testimonial blockquote {
+    font-size: 28px;
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    line-height: 1.5;
+}
+
+.testimonial cite {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Lab Solutions Section */
+.lab-solutions {
+    padding: 80px 50px;
+}
+
+.lab-solutions > .subtitle {
+    text-align: center;
+    color: #00a09a;
+    font-weight: bold;
+}
+
+.lab-solutions > h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.solution-item {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.solution-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.solution-item .image-content {
+    flex: 1;
+}
+
+.solution-item img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.solution-item .text-content {
+    flex: 1;
+}
+
+.solution-item .subtitle {
+    color: #00a09a;
+    font-weight: bold;
+}
+
+.solution-item h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.solution-item p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.solution-item button {
+    background-color: #00a09a;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    color: #333;
+    padding: 80px 50px 20px;
+}
+
+.footer-main {
+    margin-bottom: 50px;
+}
+
+.connect-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.connect-title h2 {
+    font-size: 48px;
+}
+
+.connect-title button {
+    background-color: #00a09a;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+.footer-logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #00a09a;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #333;
+    text-decoration: none;
+}
+
+.footer-column.contact ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-column.contact i {
+    color: #00a09a;
+}
+
+.map img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
